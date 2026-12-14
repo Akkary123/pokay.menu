@@ -1,0 +1,5 @@
+{
+  "_note": "Menu translations for this locale. Leave empty until POKAY supplies approved translations. Format: { \"sections\": { \"<sectionId>\": { \"title\": \"...\" } }, \"items\": { \"<itemId>\": { \"name\": \"...\", \"description\": \"...\" } } }. Untranslated entries fall back to English.",
+  "sections": {},
+  "items": {}
+}

@@ -1,0 +1,242 @@
+{
+  "_source": "Extracted verbatim from https://menu.omegasoftware.ca/pokayzgharta (Omega POS menu, branch 'Pokay Zgharta') on 2026-12-14. Image paths are relative to imageBase. Do not edit names, descriptions or prices without the restaurant's confirmation.",
+  "imageBase": "https://s3.eu-central-1.amazonaws.com/act.omegapos.com/OmegaCloud/11432/",
+  "currency": { "code": "USD", "symbol": "$", "decimals": 2 },
+  "sections": [
+    {
+      "id": "starters", "sourceMenuId": 3, "collection": "food", "title": "Starters",
+      "cover": "pda_menus/whatsapp-image-2026-10-12-at-61533-pm-1.jpeg",
+      "items": [
+        { "id": 31, "name": "Guacamole", "description": "Tortilla chips with homemade guacamole", "price": 5 },
+        { "id": 32, "name": "Edamame", "description": "Salted or spicy", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-21-at-103151-pm.jpeg",
+          "options": [{ "id": "style", "title": "Style", "min": 1, "max": 1, "source": "description", "choices": [{ "id": "salted", "name": "Salted" }, { "id": "spicy", "name": "Spicy" }] }] },
+        { "id": 33, "name": "Salmon Sensation", "description": "Salmon topped with crunchy tempura", "price": 10, "img": "SalesItems/ant00421.jpg" },
+        { "id": 34, "name": "Shrimp Dumplings", "description": null, "price": 6, "img": "SalesItems/whatsapp-image-2026-10-12-at-83744-pm-2-copy.jpeg" },
+        { "id": 35, "name": "Bao Bun", "serving": "2 pcs", "description": null, "price": 7, "img": "SalesItems/ant00396.jpg" }
+      ]
+    },
+    {
+      "id": "poke-bowls", "sourceMenuId": 7, "collection": "food", "title": "Poke Bowls",
+      "cover": "pda_menus/whatsapp-image-2026-10-12-at-61533-pm-2.jpeg",
+      "addOnGroups": ["konjac-bowls", "protein", "sauces"],
+      "items": [
+        { "id": 45, "name": "Crazy Crab", "description": "Sushi rice with crab, avocado, pineapple, rocca, edamame and carrots. Served with spicy mayo sauce", "price": 10, "img": "SalesItems/ant00343.jpg" },
+        { "id": 46, "name": "Philly Salmon", "description": "Sushi rice with salmon, crab, avocado, beetroot, edamame, pickled ginger, Philadelphia cheese, and mixed sesame seeds. Served with sweet soy sauce", "price": 14, "img": "SalesItems/ant00477.jpg" },
+        { "id": 47, "name": "Pokay Salmon", "description": "Sushi rice with salmon, avocado, mango, red cabbage, seaweed salad, and sesame mix. Served with creamy teriyaki sauce", "price": 17, "img": "SalesItems/ant00352.jpg" },
+        { "id": 48, "name": "Tropical Fiesta", "description": "Sushi rice with shrimp, crab, avocado, carrots, and mango. Served with roasted sesame sauce", "price": 12, "img": "SalesItems/ant00360.jpg" },
+        { "id": 49, "name": "Ocean Duo", "description": "Sushi rice with salmon, shrimp, seaweed, strawberry, mango, pickled ginger, edamame and sesame seeds. Served with spicy mayo sauce", "price": 19, "img": "SalesItems/ant00366.jpg" },
+        { "id": 98, "name": "Build Your Own Poke Bowl", "builder": true, "description": "Choose your base, protein, mix-ins, toppings, nuts, sprinkle and sauce.", "price": 13,
+          "options": [
+            { "id": "base", "title": "Base", "min": 1, "max": 1, "choices": [
+              { "id": "sushi-rice", "name": "Sushi Rice" }, { "id": "quinoa", "name": "Quinoa" }, { "id": "mixed-greens", "name": "Mixed Greens" }, { "id": "konjac", "name": "Ino Konjac Rice", "price": 2 } ] },
+            { "id": "protein", "title": "Protein (120g)", "min": 1, "max": 1, "choices": [
+              { "id": "shrimps", "name": "Shrimps" }, { "id": "crab", "name": "Crab" }, { "id": "chicken", "name": "Chicken" }, { "id": "beef", "name": "Beef" }, { "id": "salmon", "name": "Salmon", "price": 2 }, { "id": "tuna", "name": "Tuna", "price": 3 } ] },
+            { "id": "mixins", "title": "Mix-ins", "min": 0, "max": 3, "choices": [
+              { "id": "cucumber", "name": "Cucumber" }, { "id": "pickled-ginger", "name": "Pickled Ginger" }, { "id": "carrots", "name": "Carrots" }, { "id": "baby-rocca", "name": "Baby Rocca" }, { "id": "green-onions", "name": "Green Onions" }, { "id": "orange", "name": "Orange" }, { "id": "apple", "name": "Apple" } ] },
+            { "id": "toppings", "title": "Toppings", "min": 0, "max": 3, "choices": [
+              { "id": "edamame", "name": "Edamame" }, { "id": "seaweed-salad", "name": "Seaweed Salad" }, { "id": "beetroot", "name": "Beetroot" }, { "id": "pineapple", "name": "Pineapple" }, { "id": "mango", "name": "Mango" }, { "id": "strawberry", "name": "Strawberry" }, { "id": "kiwi", "name": "Kiwi" }, { "id": "avocado", "name": "Avocado" }, { "id": "pomegranate", "name": "Pomegranate" }, { "id": "philly-cheese", "name": "Philly Cheese" }, { "id": "feta-cheese", "name": "Feta Cheese" }, { "id": "dried-cranberry", "name": "Dried Cranberry" } ] },
+            { "id": "nuts", "title": "Nuts", "min": 1, "max": 1, "choices": [
+              { "id": "walnuts", "name": "Walnuts" }, { "id": "cashew", "name": "Cashew" } ] },
+            { "id": "sprinkle", "title": "Sprinkle", "min": 1, "max": 1, "choices": [
+              { "id": "sesame", "name": "Sesame Seeds" }, { "id": "tempura", "name": "Crunchy Tempura" } ] },
+            { "id": "sauce", "title": "Sauce", "min": 1, "max": 1, "choices": [
+              { "id": "spicy-mayo", "name": "Spicy Mayo" }, { "id": "teriyaki", "name": "Teriyaki" }, { "id": "creamy-teriyaki", "name": "Creamy Teriyaki" }, { "id": "creamy-orange", "name": "Creamy Orange" }, { "id": "roasted-sesame", "name": "Roasted Sesame" }, { "id": "soy", "name": "Soy Sauce" }, { "id": "sweet-soy", "name": "Sweet Soy" }, { "id": "sweet-chilli", "name": "Creamy Sweet Chilli Sauce" }, { "id": "pokay-mango", "name": "Pokay Mango Sauce" }, { "id": "asian", "name": "Asian Sauce" }, { "id": "balsamic", "name": "Balsamic" }, { "id": "lemon-mustard", "name": "Lemon Mustard" }, { "id": "apple-splash", "name": "Apple Splash" } ] }
+          ] }
+      ]
+    },
+    {
+      "id": "sushi-rolls", "sourceMenuId": 2, "collection": "sushi", "title": "Sushi Rolls", "serving": "4 pcs",
+      "cover": "pda_menus/sushi.jpeg",
+      "items": [
+        { "id": 9, "name": "Salmon Tobiko", "description": "Sushi rice, salmon, cream cheese sauce, tobiko wrap and lemon.", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103155-am.jpeg" },
+        { "id": 10, "name": "Grilled Salmon", "description": "Sushi rice, grilled salmon, teriyaki sauce, strawberry wrap and crunchy on top.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-100226-pm.jpeg" },
+        { "id": 18, "name": "Cheesy Salmon", "description": "Sushi rice, salmon, crab stick, cream cheese wrap and tobiko on top.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-95257-pm.jpeg" },
+        { "id": 13, "name": "Salmon Crown", "description": "Sushi rice, crab mix, marinated salmon wrap with togarashi.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-101026-pm.jpeg" },
+        { "id": 11, "name": "Mango Shrimp", "description": "Sushi rice, shrimps, mango, ginger and tobiko wrap.", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103326-am.jpeg" },
+        { "id": 12, "name": "Crab & Shrimp", "description": "Sushi rice, crab mix and shrimp mix wrap.", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-94027-pm.jpeg" },
+        { "id": 25, "name": "Salmon Avocado", "description": "Sushi rice, crab sticks, salmon and avocado wrap.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103711-am.jpeg" },
+        { "id": 15, "name": "Chili Shrimp", "description": "Sushi rice, shrimps mix, avocado wrap and creamy sweet chili sauce.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103413-am.jpeg" },
+        { "id": 14, "name": "Tuna Avocado Roll", "description": "Sushi rice, crab mix with tuna, tuna on top, avocado wrap.", "price": 5.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-101330-pm_1.jpeg" },
+        { "id": 17, "name": "Mango Crab", "description": "Sushi rice, crab mix, mango wrap and creamy sweet chili sauce.", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-100514-pm.jpeg" },
+        { "id": 19, "name": "Crab Avocado", "description": "Sushi rice, crab, avocado, cucumber and crunchy wrap.", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-95659-pm.jpeg" },
+        { "id": 20, "name": "Crunchy Duo", "description": "Sushi rice, salmon, shrimps and crunchy wrap.", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-11-at-85506-pm.jpeg" },
+        { "id": 21, "name": "Tuna Crab", "description": "Sushi rice, crab mix, tuna wrap and teriyaki sauce.", "price": 5.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-101643-pm_1.jpeg" },
+        { "id": 157, "name": "Black Pearl Salmon", "description": "Sushi rice, salmon, avocado, tobiko wrap with Pokay Mango sauce.", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-11-at-103409-pm-1.jpeg" },
+        { "id": 23, "name": "Crab Tobiko", "description": "Sushi rice, crab mix and tobiko wrap.", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103622-am.jpeg" },
+        { "id": 24, "name": "Salmon & Shrimp Mix", "description": "Sushi rice, shrimps mix and salmon wrap.", "price": 5 },
+        { "id": 26, "name": "Crab & Shrimp Mix", "description": "Sushi rice, crab sticks and shrimp mix.", "price": 4 },
+        { "id": 16, "name": "Crunchy Salmon", "description": "Sushi rice, crab, salmon, cream cheese and crunchy wrap with Pokay Mango Sauce.", "price": 5.5, "img": "SalesItems/whatsapp-image-2026-10-24-at-103437-am.jpeg" },
+        { "id": 22, "name": "Crunchy Crab", "description": "Sushi rice, crab mix, crunchy wrap and crab on top.", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-95920-pm.jpeg" },
+        { "id": 152, "name": "Salmon Mango", "description": "Sushi rice, crab sticks, salmon and mango wrap.", "price": 4.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-110703-pm.jpeg" },
+        { "id": 150, "name": "Crazy Strawberry", "description": "Sushi rice, crab mix, strawberry wrap and teriyake sauce", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-110023-pm-1.jpeg" },
+        { "id": 151, "name": "Crazy Avocado", "description": "Sushi rice, crab mix, avocado wrap and Pokay Mango sauce", "price": 3.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-110313-pm.jpeg" },
+        { "id": 154, "name": "Crazy Shrimps", "description": "Sushi rice, crab mix and shrimp wrap with sweet chili sauce.", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-11-at-91244-pm.jpeg" }
+      ]
+    },
+    {
+      "id": "dragon-rolls", "sourceMenuId": 13, "collection": "sushi", "title": "Dragon Rolls", "serving": "8 pcs",
+      "items": [
+        { "id": 27, "name": "Ruby Dragon", "description": "Sushi rice, tempura shrimps, tuna wrap, crunchy tempura and teriyaki sauce", "price": 14 },
+        { "id": 28, "name": "Pokay Dragon", "description": "Sushi rice, tempura shrimps, salmon wrap, crunchy tempura and mango sauce", "price": 13 },
+        { "id": 29, "name": "Emerald Dragon", "description": "Sushi rice, tempura shrimps, avocado wrap, crunchy tempura and teriyaki sauce", "price": 10 },
+        { "id": 30, "name": "Mango Gem Dragon", "description": "Sushi rice, tempura shrimps, mango wrap, crunchy tempura and mango sauce.", "price": 10 }
+      ]
+    },
+    {
+      "id": "nigiri-sashimi", "sourceMenuId": 9, "collection": "sushi", "title": "Nigiri & Sashimi",
+      "cover": "pda_menus/whatsapp-image-2026-10-11-at-82418-pm.jpeg",
+      "items": [
+        { "id": 3, "name": "Salmon Nigiri", "serving": "2 pcs", "description": null, "price": 5, "img": "SalesItems/whatsapp-image-2026-10-24-at-102619-am.jpeg" },
+        { "id": 4, "name": "Tuna Nigiri", "serving": "2 pcs", "description": null, "price": 6, "img": "SalesItems/whatsapp-image-2026-10-12-at-82647-pm_1.jpeg" },
+        { "id": 5, "name": "Crab Nigiri", "serving": "2 pcs", "description": null, "price": 2.5, "img": "SalesItems/whatsapp-image-2026-10-24-at-102604-am.jpeg" },
+        { "id": 6, "name": "Shrimps Nigiri", "serving": "2 pcs", "description": null, "price": 3 },
+        { "id": 7, "name": "Flamed Salmon", "serving": "2 pcs", "description": "Served with Sweet Chili sauce", "price": 5, "img": "SalesItems/whatsapp-image-2026-10-25-at-93401-pm.jpeg" },
+        { "id": 8, "name": "Flamed Tuna", "serving": "2 pcs", "description": "Served with Sweet chili sauce", "price": 6, "img": "SalesItems/whatsapp-image-2026-10-24-at-103056-am.jpeg" },
+        { "id": 155, "name": "Salmon Sashimi", "serving": "3 pcs", "description": null, "price": 5, "img": "SalesItems/whatsapp-image-2026-10-11-at-103050-pm_1.jpeg" },
+        { "id": 156, "name": "Tuna Sashimi", "serving": "3 pcs", "description": null, "price": 6.5, "img": "SalesItems/whatsapp-image-2026-10-11-at-103335-pm_1.jpeg" }
+      ]
+    },
+    {
+      "id": "sushi-salads", "sourceMenuId": 1, "collection": "sushi", "title": "Sushi Salads",
+      "cover": "pda_menus/whatsapp-image-2026-10-11-at-81530-pm.jpeg",
+      "items": [
+        { "id": 1, "name": "Crab Noodle Salad", "description": "Noodles with crab, green pepper, cucumber, mango, carrots, avocado, green onion and sesame seeds. Served with Asian sauce.", "price": 9, "img": "SalesItems/whatsapp-image-2026-10-11-at-101553-pm_1.jpeg" },
+        { "id": 2, "name": "Kani Salad", "description": "Crab, cucumber, mango, carrots, avocado. Served with Asian sauce", "price": 9, "img": "SalesItems/whatsapp-image-2026-10-11-at-101745-pm.jpeg" }
+      ]
+    },
+    {
+      "id": "burritos", "sourceMenuId": 15, "collection": "food", "title": "Burritos",
+      "cover": "pda_menus/ant00393.jpg",
+      "addOnGroups": ["konjac-burritos", "protein", "sauces"],
+      "items": [
+        { "id": 51, "name": "Salmon Burrito", "description": "Sushi rice, crab, salmon, avocado, mango, cream cheese and crunch", "price": 13, "img": "SalesItems/ant00393.jpg" },
+        { "id": 52, "name": "Shrimp Burrito", "description": "Sushi rice, shrimp, crab, cream cheese, avocado, mango and crunch", "price": 12 },
+        { "id": 53, "name": "Crab Burrito", "description": "Sushi rice, crab, avocado, mango and crunch", "price": 11, "img": "SalesItems/ant00388.jpg" }
+      ]
+    },
+    {
+      "id": "noodles", "sourceMenuId": 8, "collection": "food", "title": "Noodles",
+      "cover": "pda_menus/ant00468.jpg",
+      "items": [
+        { "id": 68, "name": "Shrimp Noodles", "description": "Noodles with shrimp, mixed bell peppers, broccoli, onion, sesame seeds and our special sauce", "price": 13, "img": "SalesItems/ant00463.jpg" },
+        { "id": 69, "name": "Beef Noodles", "description": "Noodles with beef, green pepper, broccoli, onion, pineapple, sesame seeds and our special sauce", "price": 13, "img": "SalesItems/ant00468.jpg" },
+        { "id": 70, "name": "Teriyaki Chicken Noodles", "description": "Noodles with chicken, green pepper, broccoli, onion, carrots, red cabbage, sesame seeds and our special sauce", "price": 13, "img": "SalesItems/ant00459_1.jpg" }
+      ]
+    },
+    {
+      "id": "main-courses", "sourceMenuId": 10, "collection": "food", "title": "Main Courses",
+      "cover": "pda_menus/whatsapp-image-2026-10-12-at-82529-pm-copy.jpeg",
+      "items": [
+        { "id": 71, "name": "Royal Cream Shrimp", "description": "Grilled shrimp served with white rice and special sauce", "price": 16, "img": "SalesItems/whatsapp-image-2026-10-11-at-115334-pm.jpeg" },
+        { "id": 72, "name": "Salmon Supreme", "description": "Grilled salmon served with a special creamy sauce and roasted vegetables", "price": 24, "img": "SalesItems/whatsapp-image-2026-10-11-at-115355-pm.jpeg" },
+        { "id": 73, "name": "Mediterranean Chicken", "description": "Grilled chicken spinach served with white rice, sundried tomatoes, roasted vegetables and special sauce", "price": 15, "img": "SalesItems/whatsapp-image-2026-10-11-at-115405-pm.jpeg" },
+        { "id": 74, "name": "Beef Fillet Prestige", "description": "Grilled beef tenderloin served with roasted vegetables and special sauce", "price": 18, "img": "SalesItems/whatsapp-image-2026-10-12-at-92631-am.jpeg" }
+      ]
+    },
+    {
+      "id": "sandwiches", "sourceMenuId": 4, "collection": "food", "title": "Sandwiches",
+      "cover": "pda_menus/whatsapp-image-2026-10-11-at-81331-pm_2.jpeg",
+      "addOnGroups": ["multigrain"],
+      "items": [
+        { "id": 82, "name": "Beef Parmesan Sandwich", "description": "Ciabatta with beef tenderloin, parmesan cheese, baby rocca and a mayo pesto sauce", "price": 12, "img": "SalesItems/whatsapp-image-2026-10-11-at-115413-pm.jpeg" },
+        { "id": 83, "name": "Chicken Feta Sandwich", "description": "Ciabatta with grilled chicken, apple, feta cheese, baby rocca and a special sauce", "price": 10, "img": "SalesItems/whatsapp-image-2026-10-12-at-92849-am_1.jpeg" },
+        { "id": 84, "name": "Chicken Teriyaki Sandwich", "description": "Ciabatta with grilled chicken, avocado, pickles, red cabbage, carrots, sesame seeds and a special sauce", "price": 11, "img": "SalesItems/whatsapp-image-2026-10-12-at-82756-pm-copy.jpeg" },
+        { "id": 75, "name": "Savory Chicken", "description": "Ciabatta with grilled chicken, mayo, pesto sauce, pickles, tomato, lettuce, and boiled eggs", "price": 9 },
+        { "id": 76, "name": "Rocca Chicken", "description": "Multigrain ciabatta filled with grilled chicken, light mayo, pickles, tomato, avocado and rocca", "price": 9 },
+        { "id": 77, "name": "Chicken Caesar Sandwich", "description": "Ciabatta with grilled chicken breast with lettuce, tomato and traditional Caesar sauce", "price": 9 },
+        { "id": 78, "name": "Crabby Catch", "description": "Ciabatta with crab, mustard, mayo, pickles, tomato, and sliced avocado", "price": 8 },
+        { "id": 79, "name": "Tuna Avocado", "description": "Multigrain ciabatta filled with tuna, mayo, avocado, tomato, pickles and rocca", "price": 8 },
+        { "id": 80, "name": "Pacific Salmon", "description": "Multigrain ciabatta filled with smoked salmon, cream cheese sauce, lemon and lettuce", "price": 15 },
+        { "id": 81, "name": "Bliss Beef", "description": "Ciabatta filled with beef tenderloin, caramelized onions, rocca, tomato and a special sauce", "price": 11 }
+      ]
+    },
+    {
+      "id": "salads", "sourceMenuId": 5, "collection": "food", "title": "Salads",
+      "cover": "pda_menus/whatsapp-image-2026-10-12-at-61532-pm.jpeg",
+      "addOnGroups": ["protein", "sauces"],
+      "items": [
+        { "id": 36, "name": "Summer Harvest", "description": "Mixed greens with strawberry, apple, orange, pomegranate and cashew. Served with our special balsamic or lemon sauce", "price": 8,
+          "options": [{ "id": "dressing", "title": "Dressing", "min": 1, "max": 1, "source": "description", "choices": [{ "id": "balsamic", "name": "Special balsamic" }, { "id": "lemon", "name": "Lemon" }] }] },
+        { "id": 37, "name": "Mediterranean Halloumi", "description": "Grilled halloumi with mixed greens, carrots, cucumber, cherry tomato. Served with our special balsamic sauce", "price": 9 },
+        { "id": 38, "name": "Chicken Caesar", "description": "Grilled chicken breast with lettuce, croutons, cherry tomatoes and parmesan cheese. Served with traditional Caesar sauce", "price": 10 },
+        { "id": 39, "name": "Power Quinoa", "description": "Quinoa with feta cheese, pomegranate, mixed greens, strawberries, raisins, and walnuts. Served with our special balsamic or lemon sauce", "price": 9,
+          "options": [{ "id": "dressing", "title": "Dressing", "min": 1, "max": 1, "source": "description", "choices": [{ "id": "balsamic", "name": "Special balsamic" }, { "id": "lemon", "name": "Lemon" }] }] },
+        { "id": 40, "name": "Protein Bomb", "description": "Grilled chicken breast with lettuce, avocado, tomatoes and eggs. Served with lemon-mustard dressing", "price": 8 },
+        { "id": 41, "name": "Shrimp Garden", "description": "Mixed greens with shrimp, strawberry, edamame, kiwi and carrots. Served with our apple splash sauce", "price": 10 },
+        { "id": 42, "name": "Goat Cheese Salad", "description": "Goat cheese with mixed greens, strawberries, apple, cranberry and walnuts. Served with our apple splash sauce", "price": 11 },
+        { "id": 43, "name": "Beef Parmesan Salad", "description": "Mixed greens with beef tenderloin, avocado, cherry tomato, cucumber, green onion and parmesan cheese. Served with balsamic sauce", "price": 12 },
+        { "id": 44, "name": "Chicken Strawberry Salad", "description": "Mixed greens with grilled chicken, strawberry, avocado, feta cheese, cucumber and walnuts. Served with balsamic sauce", "price": 10 }
+      ]
+    },
+    {
+      "id": "desserts", "sourceMenuId": 14, "collection": "dessert", "title": "Desserts",
+      "items": [
+        { "id": 86, "name": "Mochi", "description": "2 pcs of Mochi served with fruits", "price": 7 },
+        { "id": 87, "name": "Bahamas", "description": null, "price": 6 },
+        { "id": 88, "name": "Chocolate Sacher", "description": "Served with chocolate ice-cream", "price": 9 },
+        { "id": 149, "name": "Orange Fondant", "description": "Served with mango ice cream", "price": 10 },
+        { "id": 164, "name": "Fruits Salad", "description": "Served with cashew nuts.", "price": 5 }
+      ]
+    },
+    {
+      "id": "drinks", "sourceMenuId": 12, "collection": "beverages", "title": "Drinks",
+      "items": [
+        { "id": 89, "name": "Water", "price": 1 },
+        { "id": 163, "name": "Water Large", "price": 2 },
+        { "id": 91, "name": "Sparkling Water", "price": 3 },
+        { "id": 92, "name": "Soft Drinks", "price": 2 },
+        { "id": 93, "name": "Iced Tea", "price": 2 },
+        { "id": 90, "name": "Fresh Juice", "price": 3 },
+        { "id": 153, "name": "Beer", "price": 3 },
+        { "id": 159, "name": "Prosecco Glass", "price": 4 },
+        { "id": 130, "name": "White Wine Glass", "price": 4 },
+        { "id": 131, "name": "Red Wine Glass", "price": 5 },
+        { "id": 132, "name": "Rose Wine Glass", "price": 4 },
+        { "id": 94, "name": "White Wine Bottle", "price": 15 },
+        { "id": 95, "name": "Red Wine Bottle", "price": 19 },
+        { "id": 96, "name": "Rose Wine Bottle", "price": 15 }
+      ]
+    },
+    {
+      "id": "extras", "collection": "food", "title": "Extras & Sauces",
+      "subgroups": [
+        { "id": "protein-punch", "sourceMenuId": 6, "title": "Protein Punch", "itemIds": [61, 62, 63, 64, 65, 66, 67, 158] },
+        { "id": "extra-sauces", "sourceMenuId": 11, "title": "Extra Sauces", "itemIds": [55, 56, 57, 58, 59, 60, 128, 129, 171, 172, 173, 174] },
+        { "id": "upgrades", "title": "Upgrades", "itemIds": [50, 54, 85] }
+      ],
+      "items": [
+        { "id": 61, "name": "Extra Salmon", "price": 5 },
+        { "id": 62, "name": "Extra Shrimp", "price": 3 },
+        { "id": 63, "name": "Extra Crab", "price": 2 },
+        { "id": 64, "name": "Extra Chicken", "price": 3 },
+        { "id": 65, "name": "Extra Halloumi", "price": 3 },
+        { "id": 66, "name": "Extra Feta", "price": 2 },
+        { "id": 67, "name": "Extra Philly", "price": 1.5 },
+        { "id": 158, "name": "Extra Beef", "price": 4 },
+        { "id": 55, "name": "Spicy Mayo", "price": 1 },
+        { "id": 56, "name": "Creamy Orange", "price": 1 },
+        { "id": 57, "name": "Sweet Soy", "price": 1 },
+        { "id": 58, "name": "Roasted Sesame", "price": 1 },
+        { "id": 59, "name": "Teriyaki", "price": 1 },
+        { "id": 60, "name": "Creamy Teriyaki", "price": 1 },
+        { "id": 128, "name": "Asian Sauce", "price": 1 },
+        { "id": 129, "name": "Pokay Mango Sauce", "price": 1 },
+        { "id": 171, "name": "Balsamic", "price": 1 },
+        { "id": 172, "name": "Lemon-mustard Sauce", "price": 1 },
+        { "id": 173, "name": "Soy", "price": 1 },
+        { "id": 174, "name": "Creamy Sweet Chilli Sauce", "price": 1 },
+        { "id": 50, "name": "Upgrade to Ino Konjac Rice (Poke Bowls)", "price": 2 },
+        { "id": 54, "name": "Upgrade to Ino Konjac Rice (Burritos)", "price": 2 },
+        { "id": 85, "name": "Upgrade to Multigrain Ciabatta", "price": 1 }
+      ]
+    }
+  ],
+  "addOnGroups": {
+    "_note": "Add-on groups re-use real items from the menu's Protein Punch, Extra Sauces and Upgrade entries. Which dishes they attach to is a presentation proposal to confirm with the restaurant.",
+    "konjac-bowls": { "title": "Upgrade", "max": 1, "itemIds": [50], "label": "Ino Konjac Rice" },
+    "konjac-burritos": { "title": "Upgrade", "max": 1, "itemIds": [54], "label": "Ino Konjac Rice" },
+    "multigrain": { "title": "Upgrade", "max": 1, "itemIds": [85], "label": "Multigrain Ciabatta" },
+    "protein": { "title": "Protein Punch", "max": 8, "itemIds": [61, 62, 63, 64, 65, 66, 67, 158] },
+    "sauces": { "title": "Extra Sauce", "max": 12, "itemIds": [55, 56, 57, 58, 59, 60, 128, 129, 171, 172, 173, 174] }
+  }
+}
